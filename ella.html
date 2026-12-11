@@ -8,16 +8,16 @@
 <meta property="og:title" content="Ella — Sri Lanka">
 <meta property="og:description" content="The blue train leans through the tea, the mist comes off the hills, and nobody in the carriage is looking at their phone.">
 <meta property="og:image" content="img/ella.jpg">
-<meta name="theme-color" content="#0a0e0c">
+<meta name="theme-color" content="#000000">
 <script>document.documentElement.classList.remove('no-js');document.documentElement.classList.add('js');</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,400;9..144,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Inter+Tight:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="tokens.css">
 <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-<div class="progress" aria-hidden="true"></div>
-<header class="nav" id="nav">
+<header class="nav">
   <a class="nav__brand" href="index.html"><span class="nav__mark">සෙල්ලම්</span><span class="nav__name">Ceylon</span></a>
   <nav class="nav__links">
     <a href="index.html">Home</a>
@@ -26,19 +26,18 @@
   </nav>
 </header>
 <section class="phero">
-  <div class="phero__media" data-parallax="0.08"><img src="img/ella.jpg" alt="Ella"></div>
+  <div class="phero__media" data-parallax="0.06"><img src="img/ella.jpg" alt="Ella"></div>
   <div class="phero__veil"></div>
   <div class="phero__content">
-    <p class="phero__tag">Hill country · the train</p>
+    <p class="hero__kicker">Hill country · the train</p>
     <h1 class="phero__title">Ella</h1>
     <p class="phero__sub">The blue train leans through the tea, the mist comes off the hills, and nobody in the carriage is looking at their phone.</p>
   </div>
 </section>
-
-<section class="section">
-  <div class="wrap">
-    <div class="detail">
-      <div class="detail__main">
+<section class="band band--white">
+<div class="container">
+<div class="detail">
+      <div class="detail__main" data-reveal>
         <h2>The bridge</h2><p>The Nine Arch Bridge at Demodara was finished in 1921 — 91 metres long, 24 metres high, nine arches, no steel in the structure. It is a twenty-minute walk from Ella town through tea gardens, best reached for the early trains. Standing under an arch when the train crosses is the single most photographed moment in the hill country.</p><h2>The train is the destination</h2><p>Kandy or Nanu Oya to Ella takes six to seven hours through tea estates, tunnels and jungle. Second and third class are open-window and cheap; reserved seats sell out days ahead in season. Sit on the left side leaving Nanu Oya.</p><h2>What else is up here</h2><p>Little Adam&#x27;s Peak (45 minutes, easy, huge views), Ella Rock (a half-day hike, steeper and less obvious — take the path by the railway track), Ravana Falls, and Diyaluma if you want to swim in a waterfall at the top of a 220 m drop.</p>
         <h2>Don't miss</h2>
         <ul><li>Nine Arch Bridge at Demodara — walk down for the morning trains</li><li>Kandy/Nanu Oya → Ella train, 2nd or 3rd class</li><li>Little Adam&#x27;s Peak sunrise (45 min, easy)</li><li>Ella Rock hike and Ravana Falls</li></ul>
@@ -58,17 +57,16 @@
         </div>
       </aside>
     </div>
-    <div class="prevnext">
+    <div class="prevnext" data-reveal>
       <a href="sripada.html"><small>Previous</small><strong>← Adam&#x27;s Peak</strong></a>
       <a href="kandy.html"><small>Next</small><strong>Kandy →</strong></a>
     </div>
-  </div>
+</div>
 </section>
-
-<section class="section section--alt">
-  <div class="wrap">
-    <p class="eyebrow" data-reveal>While you are in the area</p>
-    <h2 class="h2" data-reveal>Pair it with</h2>
+<section class="band band--light">
+<div class="container">
+<p class="eyebrow" data-reveal>While you are in the area</p>
+    <h2 class="display" data-reveal>Pair it with</h2>
     <div class="grid" data-stagger><a class="card" href="tea.html" data-region="hill" data-reveal>
   <div class="card__media"><img src="img/tea.jpg" alt="Nuwara Eliya" loading="lazy"></div>
   <div class="card__body">
@@ -86,15 +84,15 @@
     <p class="card__meta">Sacred mountain · pilgrimage</p>
   </div>
 </a></div>
-  </div>
+</div>
 </section>
 <footer class="foot">
-  <div class="wrap">
+  <div class="container">
     <div class="foot__grid">
       <div>
         <p class="foot__line">ආයුබෝවන් — come see it yourself.</p>
-        <p class="muted" style="font-size:14.5px;max-width:34ch">An independent guide to twelve places in
-        Sri Lanka, built for people planning a first trip.</p>
+        <p style="margin:0;max-width:34ch">An independent guide to twelve places in Sri Lanka, written
+        for people planning a first trip to the island.</p>
       </div>
       <div>
         <h4>Places</h4>
@@ -113,8 +111,10 @@
     <p class="foot__credits">Photography from Wikimedia Commons (CC BY-SA / public domain): Sigiriya,
       Sri Pada, Demodara, Kandy, Galle, Udawalawe, Nuwara Eliya, Polonnaruwa, Dambulla, Mirissa,
       Koggala and Colombo. Text and selection by the site author. Static site — no trackers,
-      no cookies.</p>
+      no cookies. Visual language adapted from the open-design Apple design system
+      (github.com/nexu-io/open-design), used under its published licence.</p>
   </div>
-</footer><script src="script.js" onerror="document.documentElement.classList.remove('js')"></script>
+</footer>
+<script src="script.js" onerror="document.documentElement.classList.remove('js')"></script>
 </body>
 </html>

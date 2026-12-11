@@ -8,16 +8,16 @@
 <meta property="og:title" content="Sri Lanka — Twelve Places Worth Crossing The World For">
 <meta property="og:description" content="An independent guide to twelve places in Sri Lanka: Sigiriya, Adam&#x27;s Peak, Ella, Kandy, Galle Fort, Udawalawe, Nuwara Eliya, Polonnaruwa, Dambulla, Mirissa, the stilt fishermen and Colombo.">
 <meta property="og:image" content="img/sigiriya.jpg">
-<meta name="theme-color" content="#0a0e0c">
+<meta name="theme-color" content="#000000">
 <script>document.documentElement.classList.remove('no-js');document.documentElement.classList.add('js');</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,400;9..144,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Inter+Tight:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="tokens.css">
 <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-<div class="progress" aria-hidden="true"></div>
-<header class="nav" id="nav">
+<header class="nav">
   <a class="nav__brand" href="index.html"><span class="nav__mark">සෙල්ලම්</span><span class="nav__name">Ceylon</span></a>
   <nav class="nav__links">
     <a href="index.html" aria-current="page">Home</a>
@@ -26,44 +26,45 @@
   </nav>
 </header>
 <section class="hero">
-  <div class="hero__media" data-parallax="0.10"><img src="img/sigiriya.jpg" alt="Sigiriya rock fortress at golden hour" fetchpriority="high"></div>
+  <div class="hero__media" data-parallax="0.08"><img src="img/sigiriya.jpg" alt="Sigiriya rock fortress at golden hour" fetchpriority="high"></div>
   <div class="hero__veil"></div>
   <div class="hero__content">
     <p class="hero__kicker" data-reveal>Island of serendipity</p>
     <h1 class="hero__title"><span>Sri</span> <span>Lanka</span></h1>
-    <p class="hero__lede" data-reveal>Twelve places worth crossing the world for: a rock that was a palace,
-      a mountain you climb in the dark to watch its shadow fall on the clouds, and a train that leans
-      through the tea.</p>
+    <p class="hero__lede" data-reveal>Twelve places worth crossing the world for. A rock that was a
+      palace. A mountain you climb in the dark to watch its shadow fall on the clouds.</p>
     <div class="hero__actions" data-reveal>
       <a class="btn" href="places.html">See all 12 places</a>
-      <a class="btn btn--ghost" href="plan.html">Plan a trip</a>
+      <a class="link-arrow" href="plan.html">Plan a trip</a>
     </div>
-    <p class="hero__meta" data-reveal>8 UNESCO World Heritage sites · 26 national parks · everything a few hours apart</p>
   </div>
-  <a class="scroll-cue" href="#intro" aria-label="Scroll"><span></span></a>
 </section>
 
-<div class="marquee" aria-hidden="true"><div class="marquee__track"><span>Sigiriya <i>◆</i></span><span>Adam's Peak <i>◆</i></span><span>Ella <i>◆</i></span><span>Kandy <i>◆</i></span><span>Galle Fort <i>◆</i></span><span>Udawalawe <i>◆</i></span><span>Nuwara Eliya <i>◆</i></span><span>Polonnaruwa <i>◆</i></span><span>Dambulla <i>◆</i></span><span>Mirissa <i>◆</i></span><span>Stilt Fishermen <i>◆</i></span><span>Colombo <i>◆</i></span></div></div>
+<section class="band band--white band--tight">
+  <div class="container">
+    <p class="eyebrow" data-reveal>Twelve places</p>
+    <nav class="strip" data-stagger>
+      <a href="sigiriya.html">Sigiriya</a><a href="sripada.html">Adam&#x27;s Peak</a><a href="ella.html">Ella</a><a href="kandy.html">Kandy</a><a href="galle.html">Galle Fort</a><a href="elephants.html">Udawalawe</a><a href="tea.html">Nuwara Eliya</a><a href="polonnaruwa.html">Polonnaruwa</a><a href="dambulla.html">Dambulla</a><a href="mirissa.html">Mirissa</a><a href="stilt.html">Stilt Fishermen</a><a href="colombo.html">Colombo</a>
+    </nav>
+  </div>
+</section>
 
-<section class="section" id="intro">
-  <div class="wrap">
-    <p class="eyebrow" data-reveal>The island</p>
-    <p class="lede" data-reveal>In 65,000 square kilometres, Sri Lanka holds <em>eight UNESCO World
-      Heritage sites</em>, the world's oldest recorded tree, two monsoons, leopards, blue whales, and
-      tea-growing highlands that look like another planet. Nothing is far from anything.</p>
-    <dl class="stats" data-stagger data-reveal>
-      <div><dt data-count="26">0</dt><dd>National parks</dd></div>
-      <div><dt data-count="8">0</dt><dd>UNESCO sites</dd></div>
-      <div><dt data-count="1340" data-sep="1" data-suffix=" km">0</dt><dd>Of coastline</dd></div>
-      <div><dt data-count="2524" data-sep="1" data-suffix=" m">0</dt><dd>Highest peak</dd></div>
+<section class="band band--light">
+<div class="container">
+<p class="eyebrow" data-reveal>The island</p>
+    <p class="statement" data-reveal>In 65,000 square kilometres, Sri Lanka holds <span style="color:var(--accent)">eight UNESCO World Heritage sites</span>, the world's oldest recorded tree, two monsoons, leopards, blue whales, and tea-growing highlands that look like another planet. Nothing is far from anything.</p>
+    <dl class="stats" data-stagger>
+      <div data-reveal><dt data-count="26">0</dt><dd>National parks</dd></div>
+      <div data-reveal><dt data-count="8">0</dt><dd>UNESCO World Heritage sites</dd></div>
+      <div data-reveal><dt data-count="1340" data-sep="1" data-suffix=" km">0</dt><dd>Of coastline</dd></div>
+      <div data-reveal><dt data-count="2524" data-sep="1" data-suffix=" m">0</dt><dd>Highest peak</dd></div>
     </dl>
-  </div>
+</div>
 </section>
-
-<section class="section section--alt">
-  <div class="wrap">
-    <p class="eyebrow" data-reveal>Start here</p>
-    <h2 class="h2" data-reveal>Three that change the trip</h2>
+<section class="band band--white">
+<div class="container">
+<p class="eyebrow" data-reveal>Start here</p>
+    <h2 class="display" data-reveal>Three that change the trip</h2>
     <div class="grid" data-stagger>
       <a class="card" href="sigiriya.html" data-region="culture" data-reveal>
   <div class="card__media"><img src="img/sigiriya.jpg" alt="Sigiriya" loading="lazy"></div>
@@ -91,15 +92,14 @@
   </div>
 </a>
     </div>
-  </div>
+</div>
 </section>
-
-<section class="section">
-  <div class="wrap">
-    <p class="eyebrow" data-reveal>All of it</p>
-    <h2 class="h2" data-reveal>Twelve places, in detail</h2>
-    <p class="muted narrow" data-reveal style="margin-bottom:34px">Each one has its own page: what it is,
-      how to get there, when to go and what to watch out for.</p>
+<section class="band band--light">
+<div class="container">
+<p class="eyebrow" data-reveal>All of it</p>
+    <h2 class="display" data-reveal>Twelve places, in detail</h2>
+    <p class="muted narrow" data-reveal style="margin-bottom:var(--space-8)">Each has its own page: what
+      it is, how to get there, when to go, and what to watch out for.</p>
     <div class="grid" data-stagger>
       <a class="card" href="sripada.html" data-region="hill" data-reveal>
   <div class="card__media"><img src="img/sripada.jpg" alt="Adam&#x27;s Peak" loading="lazy"></div>
@@ -151,48 +151,43 @@
   </div>
 </a>
     </div>
-    <p style="margin-top:34px" data-reveal><a class="btn" href="places.html">Browse all 12 places</a></p>
-  </div>
+    <p style="margin:var(--space-8) 0 0" data-reveal><a class="btn btn--dark" href="places.html">Browse all 12 places</a></p>
+</div>
 </section>
-
-<section class="section section--alt">
-  <div class="wrap">
-    <blockquote class="quote" data-reveal>
-      &ldquo;You arrive for the beaches and the elephants. You leave thinking about the man on the pole
-      in the surf, and the drums at six thirty in Kandy.&rdquo;
-      <footer>On a first trip to Sri Lanka</footer>
+<section class="band band--white">
+<div class="container">
+<blockquote class="quote" data-reveal>
+      <p style="margin:0">&ldquo;You arrive for the beaches and the elephants. You leave thinking about
+      the man on the pole in the surf, and the drums at six thirty in Kandy.&rdquo;</p>
+      <footer>A first trip to Sri Lanka</footer>
     </blockquote>
-  </div>
+</div>
 </section>
-
-<section class="section">
-  <div class="wrap">
-    <p class="eyebrow" data-reveal>Before you book</p>
-    <h2 class="h2" data-reveal>When to come</h2>
-    <div class="grid" data-stagger>
+<section class="band band--light">
+<div class="container">
+<p class="eyebrow" data-reveal>Before you book</p>
+    <h2 class="display" data-reveal>When to come</h2>
+    <div class="grid grid--three" data-stagger>
       <div class="card" data-reveal><div class="card__body"><h3 class="card__title">West &amp; south</h3>
         <p class="card__text"><strong>December – March.</strong> Colombo, Galle, Mirissa and the Cultural
-        Triangle. Dry, bright — the best months for beaches and ruins.</p></div></div>
+        Triangle. Dry, bright, the best months for beaches and ruins.</p></div></div>
       <div class="card" data-reveal><div class="card__body"><h3 class="card__title">East coast</h3>
-        <p class="card__text"><strong>May – September.</strong> Trincomalee, Arugam Bay, Pasikuda. When the
-        south is wet, the east is glass.</p></div></div>
+        <p class="card__text"><strong>May – September.</strong> Trincomalee, Arugam Bay, Pasikuda. When
+        the south is wet, the east is glass.</p></div></div>
       <div class="card" data-reveal><div class="card__body"><h3 class="card__title">Hill country</h3>
-        <p class="card__text"><strong>January – April.</strong> Kandy, Nuwara Eliya, Ella. Clear mornings,
-        cold nights, the tea at its best.</p></div></div>
-      <div class="card" data-reveal><div class="card__body"><h3 class="card__title">Shoulder months</h3>
-        <p class="card__text"><strong>April and October.</strong> Changeable everywhere, but cheaper,
-        emptier and still perfectly good.</p></div></div>
+        <p class="card__text"><strong>January – April.</strong> Kandy, Nuwara Eliya, Ella. Clear
+        mornings, cold nights, the tea at its best.</p></div></div>
     </div>
-    <p style="margin-top:34px" data-reveal><a class="btn btn--ghost" href="plan.html">Full planning guide</a></p>
-  </div>
+    <p style="margin:var(--space-8) 0 0" data-reveal><a class="link-arrow" href="plan.html">Read the full planning guide</a></p>
+</div>
 </section>
 <footer class="foot">
-  <div class="wrap">
+  <div class="container">
     <div class="foot__grid">
       <div>
         <p class="foot__line">ආයුබෝවන් — come see it yourself.</p>
-        <p class="muted" style="font-size:14.5px;max-width:34ch">An independent guide to twelve places in
-        Sri Lanka, built for people planning a first trip.</p>
+        <p style="margin:0;max-width:34ch">An independent guide to twelve places in Sri Lanka, written
+        for people planning a first trip to the island.</p>
       </div>
       <div>
         <h4>Places</h4>
@@ -211,8 +206,10 @@
     <p class="foot__credits">Photography from Wikimedia Commons (CC BY-SA / public domain): Sigiriya,
       Sri Pada, Demodara, Kandy, Galle, Udawalawe, Nuwara Eliya, Polonnaruwa, Dambulla, Mirissa,
       Koggala and Colombo. Text and selection by the site author. Static site — no trackers,
-      no cookies.</p>
+      no cookies. Visual language adapted from the open-design Apple design system
+      (github.com/nexu-io/open-design), used under its published licence.</p>
   </div>
-</footer><script src="script.js" onerror="document.documentElement.classList.remove('js')"></script>
+</footer>
+<script src="script.js" onerror="document.documentElement.classList.remove('js')"></script>
 </body>
 </html>

@@ -8,16 +8,16 @@
 <meta property="og:title" content="Polonnaruwa — Sri Lanka">
 <meta property="og:description" content="Cycle between ruins in silence, past four Buddhas carved from a single slab of granite.">
 <meta property="og:image" content="img/polonnaruwa.jpg">
-<meta name="theme-color" content="#0a0e0c">
+<meta name="theme-color" content="#000000">
 <script>document.documentElement.classList.remove('no-js');document.documentElement.classList.add('js');</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,400;9..144,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Inter+Tight:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="tokens.css">
 <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-<div class="progress" aria-hidden="true"></div>
-<header class="nav" id="nav">
+<header class="nav">
   <a class="nav__brand" href="index.html"><span class="nav__mark">සෙල්ලම්</span><span class="nav__name">Ceylon</span></a>
   <nav class="nav__links">
     <a href="index.html">Home</a>
@@ -26,19 +26,18 @@
   </nav>
 </header>
 <section class="phero">
-  <div class="phero__media" data-parallax="0.08"><img src="img/polonnaruwa.jpg" alt="Polonnaruwa"></div>
+  <div class="phero__media" data-parallax="0.06"><img src="img/polonnaruwa.jpg" alt="Polonnaruwa"></div>
   <div class="phero__veil"></div>
   <div class="phero__content">
-    <p class="phero__tag">Ancient capital · UNESCO</p>
+    <p class="hero__kicker">Ancient capital · UNESCO</p>
     <h1 class="phero__title">Polonnaruwa</h1>
     <p class="phero__sub">Cycle between ruins in silence, past four Buddhas carved from a single slab of granite.</p>
   </div>
 </section>
-
-<section class="section">
-  <div class="wrap">
-    <div class="detail">
-      <div class="detail__main">
+<section class="band band--white">
+<div class="container">
+<div class="detail">
+      <div class="detail__main" data-reveal>
         <h2>The city that replaced Anuradhapura</h2><p>When Anuradhapura fell to invasion in the 10th century, the capital moved here. Under King Parakramabahu I in the 12th century, Polonnaruwa became a city of irrigation engineering, monasteries and royal baths — the Sea of Parakrama reservoir he built still waters the fields around it.</p><h2>The Gal Vihara</h2><p>Four Buddha figures carved out of one long face of granite: a seated figure in meditation, a standing figure, a reclining Buddha almost 14 metres long, and a small seated one in a closed shrine. It is the finest rock sculpture in the country and, somehow, still quiet.</p><h2>How to see it</h2><p>Hire a bicycle at the entrance and take the whole day: the Royal Palace and its bath, the Quadrangle with its seven shrines, the Rankot and Kiri Vehera stupas, the statue said to be Parakramabahu, and Gal Vihara last, in the low sun.</p>
         <h2>Don't miss</h2>
         <ul><li>Gal Vihara — four Buddhas carved from one slab</li><li>The Quadrangle: seven shrines in one walled terrace</li><li>Parakramabahu&#x27;s royal palace and bathing pool</li><li>Lankatilaka and Rankot Vehera at golden hour</li></ul>
@@ -58,17 +57,16 @@
         </div>
       </aside>
     </div>
-    <div class="prevnext">
+    <div class="prevnext" data-reveal>
       <a href="tea.html"><small>Previous</small><strong>← Nuwara Eliya</strong></a>
       <a href="dambulla.html"><small>Next</small><strong>Dambulla →</strong></a>
     </div>
-  </div>
+</div>
 </section>
-
-<section class="section section--alt">
-  <div class="wrap">
-    <p class="eyebrow" data-reveal>While you are in the area</p>
-    <h2 class="h2" data-reveal>Pair it with</h2>
+<section class="band band--light">
+<div class="container">
+<p class="eyebrow" data-reveal>While you are in the area</p>
+    <h2 class="display" data-reveal>Pair it with</h2>
     <div class="grid" data-stagger><a class="card" href="sigiriya.html" data-region="culture" data-reveal>
   <div class="card__media"><img src="img/sigiriya.jpg" alt="Sigiriya" loading="lazy"></div>
   <div class="card__body">
@@ -86,15 +84,15 @@
     <p class="card__meta">Cave temple · UNESCO</p>
   </div>
 </a></div>
-  </div>
+</div>
 </section>
 <footer class="foot">
-  <div class="wrap">
+  <div class="container">
     <div class="foot__grid">
       <div>
         <p class="foot__line">ආයුබෝවන් — come see it yourself.</p>
-        <p class="muted" style="font-size:14.5px;max-width:34ch">An independent guide to twelve places in
-        Sri Lanka, built for people planning a first trip.</p>
+        <p style="margin:0;max-width:34ch">An independent guide to twelve places in Sri Lanka, written
+        for people planning a first trip to the island.</p>
       </div>
       <div>
         <h4>Places</h4>
@@ -113,8 +111,10 @@
     <p class="foot__credits">Photography from Wikimedia Commons (CC BY-SA / public domain): Sigiriya,
       Sri Pada, Demodara, Kandy, Galle, Udawalawe, Nuwara Eliya, Polonnaruwa, Dambulla, Mirissa,
       Koggala and Colombo. Text and selection by the site author. Static site — no trackers,
-      no cookies.</p>
+      no cookies. Visual language adapted from the open-design Apple design system
+      (github.com/nexu-io/open-design), used under its published licence.</p>
   </div>
-</footer><script src="script.js" onerror="document.documentElement.classList.remove('js')"></script>
+</footer>
+<script src="script.js" onerror="document.documentElement.classList.remove('js')"></script>
 </body>
 </html>

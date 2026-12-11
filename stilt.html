@@ -8,16 +8,16 @@
 <meta property="og:title" content="Stilt Fishermen — Sri Lanka">
 <meta property="og:description" content="A line of silhouettes on poles in the water at first light: the most photographed image in Asia, and a real livelihood.">
 <meta property="og:image" content="img/stilt.jpg">
-<meta name="theme-color" content="#0a0e0c">
+<meta name="theme-color" content="#000000">
 <script>document.documentElement.classList.remove('no-js');document.documentElement.classList.add('js');</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,400;9..144,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Inter+Tight:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="tokens.css">
 <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-<div class="progress" aria-hidden="true"></div>
-<header class="nav" id="nav">
+<header class="nav">
   <a class="nav__brand" href="index.html"><span class="nav__mark">සෙල්ලම්</span><span class="nav__name">Ceylon</span></a>
   <nav class="nav__links">
     <a href="index.html">Home</a>
@@ -26,19 +26,18 @@
   </nav>
 </header>
 <section class="phero">
-  <div class="phero__media" data-parallax="0.08"><img src="img/stilt.jpg" alt="Stilt Fishermen"></div>
+  <div class="phero__media" data-parallax="0.06"><img src="img/stilt.jpg" alt="Stilt Fishermen"></div>
   <div class="phero__veil"></div>
   <div class="phero__content">
-    <p class="phero__tag">Koggala &amp; Weligama · tradition</p>
+    <p class="hero__kicker">Koggala &amp; Weligama · tradition</p>
     <h1 class="phero__title">Stilt Fishermen</h1>
     <p class="phero__sub">A line of silhouettes on poles in the water at first light: the most photographed image in Asia, and a real livelihood.</p>
   </div>
 </section>
-
-<section class="section">
-  <div class="wrap">
-    <div class="detail">
-      <div class="detail__main">
+<section class="band band--white">
+<div class="container">
+<div class="detail">
+      <div class="detail__main" data-reveal>
         <h2>What is actually happening</h2><p>The fisherman sits on a crossbar lashed to a pole driven into the seabed, sometimes a hundred metres out, and works a rod with both hands over a shallow reef. The height keeps him above the breaking waves and his scent off the water. A session is two hours, at dawn and again at dusk, for a catch of small reef fish.</p><h2>Where and when</h2><p>The classic stretch is Koggala and Kathaluwa, between Galle and Weligama; Weligama has its own group near the river mouth. They go out at first light — by 8am the poles are often empty.</p><h2>Photographs, fairly</h2><p>Many of the men are paid to pose now, and that is their income — if you want the picture, expect to pay and agree a price first. If you want the real thing, go at 5:30am, keep your distance and use a long lens. Do not wade out to the poles.</p>
         <h2>Don't miss</h2>
         <ul><li>Dawn session at Koggala / Kathaluwa (5:30–7am)</li><li>Weligama river mouth group and the bay</li><li>The coast road between Galle and Matara, stopping as you go</li><li>Koggala Lake boat trips for birds and cinnamon islets</li></ul>
@@ -58,17 +57,16 @@
         </div>
       </aside>
     </div>
-    <div class="prevnext">
+    <div class="prevnext" data-reveal>
       <a href="mirissa.html"><small>Previous</small><strong>← Mirissa</strong></a>
       <a href="colombo.html"><small>Next</small><strong>Colombo →</strong></a>
     </div>
-  </div>
+</div>
 </section>
-
-<section class="section section--alt">
-  <div class="wrap">
-    <p class="eyebrow" data-reveal>While you are in the area</p>
-    <h2 class="h2" data-reveal>Pair it with</h2>
+<section class="band band--light">
+<div class="container">
+<p class="eyebrow" data-reveal>While you are in the area</p>
+    <h2 class="display" data-reveal>Pair it with</h2>
     <div class="grid" data-stagger><a class="card" href="galle.html" data-region="coast" data-reveal>
   <div class="card__media"><img src="img/galle.jpg" alt="Galle Fort" loading="lazy"></div>
   <div class="card__body">
@@ -86,15 +84,15 @@
     <p class="card__meta">South coast · whales</p>
   </div>
 </a></div>
-  </div>
+</div>
 </section>
 <footer class="foot">
-  <div class="wrap">
+  <div class="container">
     <div class="foot__grid">
       <div>
         <p class="foot__line">ආයුබෝවන් — come see it yourself.</p>
-        <p class="muted" style="font-size:14.5px;max-width:34ch">An independent guide to twelve places in
-        Sri Lanka, built for people planning a first trip.</p>
+        <p style="margin:0;max-width:34ch">An independent guide to twelve places in Sri Lanka, written
+        for people planning a first trip to the island.</p>
       </div>
       <div>
         <h4>Places</h4>
@@ -113,8 +111,10 @@
     <p class="foot__credits">Photography from Wikimedia Commons (CC BY-SA / public domain): Sigiriya,
       Sri Pada, Demodara, Kandy, Galle, Udawalawe, Nuwara Eliya, Polonnaruwa, Dambulla, Mirissa,
       Koggala and Colombo. Text and selection by the site author. Static site — no trackers,
-      no cookies.</p>
+      no cookies. Visual language adapted from the open-design Apple design system
+      (github.com/nexu-io/open-design), used under its published licence.</p>
   </div>
-</footer><script src="script.js" onerror="document.documentElement.classList.remove('js')"></script>
+</footer>
+<script src="script.js" onerror="document.documentElement.classList.remove('js')"></script>
 </body>
 </html>

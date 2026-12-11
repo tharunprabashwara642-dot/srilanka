@@ -8,16 +8,16 @@
 <meta property="og:title" content="Plan your trip — Sri Lanka travel guide">
 <meta property="og:description" content="Seasons, three itineraries, transport, budget and practical notes for a first trip to Sri Lanka.">
 <meta property="og:image" content="img/tea.jpg">
-<meta name="theme-color" content="#0a0e0c">
+<meta name="theme-color" content="#000000">
 <script>document.documentElement.classList.remove('no-js');document.documentElement.classList.add('js');</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,400;9..144,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Inter+Tight:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="tokens.css">
 <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-<div class="progress" aria-hidden="true"></div>
-<header class="nav" id="nav">
+<header class="nav">
   <a class="nav__brand" href="index.html"><span class="nav__mark">සෙල්ලම්</span><span class="nav__name">Ceylon</span></a>
   <nav class="nav__links">
     <a href="index.html">Home</a>
@@ -26,52 +26,49 @@
   </nav>
 </header>
 <section class="phero">
-  <div class="phero__media" data-parallax="0.08"><img src="img/tea.jpg" alt="Tea plantation in the hill country"></div>
+  <div class="phero__media" data-parallax="0.06"><img src="img/tea.jpg" alt="Plan your trip"></div>
   <div class="phero__veil"></div>
   <div class="phero__content">
-    <p class="phero__tag">Planning</p>
+    <p class="hero__kicker">Planning</p>
     <h1 class="phero__title">Plan your trip</h1>
-    <p class="phero__sub">Two monsoons, one small island, and three routes that actually work. Read this
-      before you book anything.</p>
+    <p class="phero__sub">Two monsoons, one small island, and three routes that actually work. Read this before you book anything.</p>
   </div>
 </section>
-
-<section class="section">
-  <div class="wrap">
-    <p class="eyebrow" data-reveal>Seasons</p>
-    <h2 class="h2" data-reveal>When to come</h2>
-    <p class="muted narrow" data-reveal style="margin-bottom:34px">Sri Lanka has two monsoons on opposite
-      sides of the island, which is the single most useful thing to know: it is almost always the right
-      season somewhere.</p>
-    <div class="grid" data-stagger>
+<section class="band band--white">
+<div class="container">
+<p class="eyebrow" data-reveal>Seasons</p>
+    <h2 class="display" data-reveal>When to come</h2>
+    <p class="muted narrow" data-reveal style="margin-bottom:var(--space-8)">Sri Lanka has two monsoons
+      on opposite sides of the island — the single most useful thing to know. It is almost always the
+      right season somewhere.</p>
+    <div class="grid grid--three" data-stagger>
       <div class="card" data-reveal><div class="card__body"><h3 class="card__title">December – March</h3>
         <p class="card__text">The classic season. West and south coasts, Colombo, Galle, Mirissa, the
-        Cultural Triangle, hill country. Dry and bright; book ahead for Christmas and New Year.</p>
+        Cultural Triangle, hill country. Dry and bright.</p>
         <p class="card__meta">Best for a first trip</p></div></div>
       <div class="card" data-reveal><div class="card__body"><h3 class="card__title">May – September</h3>
         <p class="card__text">The east coast's turn: Trincomalee, Arugam Bay, Pasikuda, plus the
-        Cultural Triangle and the hill country, which are fine year-round.</p>
+        Cultural Triangle and hill country, which are fine year-round.</p>
         <p class="card__meta">Best for surf and quiet beaches</p></div></div>
       <div class="card" data-reveal><div class="card__body"><h3 class="card__title">April &amp; October</h3>
-        <p class="card__text">The changeover. Rain is possible anywhere, prices drop and the sites are
-        half empty. Still perfectly good travel, especially if you are flexible.</p>
+        <p class="card__text">The changeover. Rain possible anywhere, prices drop, sites half empty.
+        Still perfectly good travel if you are flexible.</p>
         <p class="card__meta">Best value</p></div></div>
       <div class="card" data-reveal><div class="card__body"><h3 class="card__title">Pilgrim season</h3>
-        <p class="card__text">Adam's Peak is climbed at night from December to May, with the paths lit
-        and stalls open. Outside that window it is dark, wet and not advisable.</p>
+        <p class="card__text">Adam's Peak is climbed at night from December to May, paths lit and stalls
+        open. Outside that window it is dark, wet and not advisable.</p>
         <p class="card__meta">Adam's Peak only</p></div></div>
     </div>
-  </div>
+</div>
 </section>
-
-<section class="section section--alt" id="itineraries">
-  <div class="wrap">
-    <p class="eyebrow" data-reveal>Routes</p>
-    <h2 class="h2" data-reveal>Three itineraries</h2>
-    <div class="grid" data-stagger style="grid-template-columns:repeat(auto-fit,minmax(280px,1fr))">
+<section class="band band--light">
+<div class="container">
+<p class="eyebrow" data-reveal>Routes</p>
+    <h2 class="display" id="itineraries" data-reveal>Three itineraries</h2>
+    <div class="grid grid--three" data-stagger>
       <div class="card" data-reveal><div class="card__body">
         <h3 class="card__title">7 days — the essentials</h3>
-        <ol class="timeline" style="margin-top:16px">
+        <ol class="timeline" style="margin-top:var(--space-4)">
           <li><b>Day 1</b><span>Arrive Colombo. Evening at Galle Face Green.</span></li>
           <li><b>Day 2</b><span>Sigiriya and Dambulla.</span></li>
           <li><b>Day 3</b><span>Polonnaruwa by bicycle.</span></li>
@@ -83,7 +80,7 @@
       </div></div>
       <div class="card" data-reveal><div class="card__body">
         <h3 class="card__title">10 days — with the coast</h3>
-        <ol class="timeline" style="margin-top:16px">
+        <ol class="timeline" style="margin-top:var(--space-4)">
           <li><b>Days 1–5</b><span>The 7-day route, unhurried.</span></li>
           <li><b>Day 6</b><span>Udawalawe safari from Ella.</span></li>
           <li><b>Day 7</b><span>Mirissa — beach and Coconut Tree Hill.</span></li>
@@ -94,7 +91,7 @@
       </div></div>
       <div class="card" data-reveal><div class="card__body">
         <h3 class="card__title">14 days — add Adam's Peak</h3>
-        <ol class="timeline" style="margin-top:16px">
+        <ol class="timeline" style="margin-top:var(--space-4)">
           <li><b>Days 1–3</b><span>Cultural Triangle: Sigiriya, Dambulla, Polonnaruwa.</span></li>
           <li><b>Day 4</b><span>Kandy.</span></li>
           <li><b>Days 5–6</b><span>Nuwara Eliya and the tea estates.</span></li>
@@ -106,23 +103,22 @@
         </ol>
       </div></div>
     </div>
-  </div>
+</div>
 </section>
-
-<section class="section" id="getting-around">
-  <div class="wrap">
-    <p class="eyebrow" data-reveal>Logistics</p>
-    <h2 class="h2" data-reveal>Getting around</h2>
+<section class="band band--white">
+<div class="container">
+<p class="eyebrow" data-reveal>Logistics</p>
+    <h2 class="display" id="getting-around" data-reveal>Getting around</h2>
     <div class="detail">
-      <div class="detail__main">
+      <div class="detail__main" data-reveal>
         <h2>Train</h2>
         <p>The scenery is the reason: Kandy → Ella through the tea, and Colombo → Galle along the coast.
-        Second and third class are cheap and open-windowed; reserved seats sell out days ahead in season,
-        so book the moment your dates are fixed. The timetable is short — check it at the station.</p>
+        Second and third class are cheap and open-windowed; reserved seats sell out days ahead in
+        season. The timetable is short — check it at the station.</p>
         <h2>Private car and driver</h2>
-        <p>For everything else, a car with a driver is the standard way to travel: roughly USD 50–70 a day
-        including fuel, for up to three people. It turns a four-hour transfer into three stops you did not
-        know you wanted.</p>
+        <p>For everything else this is the standard way to travel: roughly USD 50–70 a day including
+        fuel, for up to three people. It turns a four-hour transfer into three stops you did not know
+        you wanted.</p>
         <h2>Tuk-tuk and taxi</h2>
         <p>Short hops and the cities. Use the PickMe app for a fixed price instead of negotiating, or
         agree the fare before you get in.</p>
@@ -137,7 +133,7 @@
             <dt>Budget</dt><dd>USD 30–40 / day</dd>
             <dt>Mid-range</dt><dd>USD 60–100 / day</dd>
             <dt>Comfortable</dt><dd>USD 130+ / day</dd>
-            <dt>Estates ticket</dt><dd>Most sites USD 25–36</dd>
+            <dt>Site tickets</dt><dd>USD 25–36 each</dd>
             <dt>Tipping</dt><dd>10% or a few hundred rupees</dd>
           </dl>
         </div>
@@ -153,52 +149,43 @@
         </div>
       </aside>
     </div>
-  </div>
+</div>
 </section>
-
-<section class="section section--alt" id="practical">
-  <div class="wrap">
-    <p class="eyebrow" data-reveal>Before you fly</p>
-    <h2 class="h2" data-reveal>Practical notes</h2>
-    <div class="grid" data-stagger>
+<section class="band band--light">
+<div class="container">
+<p class="eyebrow" data-reveal>Before you fly</p>
+    <h2 class="display" id="practical" data-reveal>Practical notes</h2>
+    <div class="grid grid--three" data-stagger>
       <div class="card" data-reveal><div class="card__body"><h3 class="card__title">Entry</h3>
-        <p class="card__text">Most nationalities need permission before arrival, applied for online. Rules
-        and fees change — check the official Sri Lanka visa/ETA site for your passport a few weeks ahead,
-        and print the approval.</p></div></div>
+        <p class="card__text">Most nationalities need permission before arrival, applied for online.
+        Rules and fees change — check the official Sri Lanka visa/ETA site for your passport a few
+        weeks ahead, and print the approval.</p></div></div>
       <div class="card" data-reveal><div class="card__body"><h3 class="card__title">Money</h3>
-        <p class="card__text">Sri Lankan rupees. Cards work in hotels, the cities and most restaurants;
-        carry cash for small towns, tuk-tuks, entry fees and street food. ATMs are common.</p></div></div>
+        <p class="card__text">Sri Lankan rupees. Cards work in hotels, cities and most restaurants;
+        carry cash for small towns, tuk-tuks, entry fees and street food.</p></div></div>
       <div class="card" data-reveal><div class="card__body"><h3 class="card__title">Temples</h3>
-        <p class="card__text">Shoulders and knees covered, shoes off before you go in. Many sites will
-        lend or rent a sarong. Never turn your back to a Buddha for a photograph.</p></div></div>
+        <p class="card__text">Shoulders and knees covered, shoes off before you go in. Many sites lend
+        or rent a sarong. Never turn your back to a Buddha for a photograph.</p></div></div>
       <div class="card" data-reveal><div class="card__body"><h3 class="card__title">Health</h3>
         <p class="card__text">Drink sealed or boiled water, use mosquito repellent around dusk, and take
         the usual travel advice from your doctor. Pharmacies are everywhere.</p></div></div>
       <div class="card" data-reveal><div class="card__body"><h3 class="card__title">Pack</h3>
-        <p class="card__text">Light clothes, a jacket for the hill country (it gets cold), grip shoes for
-        Sigiriya and Adam's Peak, a sarong, sunscreen, and a light rain shell whatever the season.</p></div></div>
+        <p class="card__text">Light clothes, a jacket for the hill country, grip shoes for Sigiriya and
+        Adam's Peak, a sarong, sunscreen, and a light rain shell whatever the season.</p></div></div>
       <div class="card" data-reveal><div class="card__body"><h3 class="card__title">Travel well</h3>
-        <p class="card__text">Do not ride elephants, do not buy coral or turtle shell, and do not pose
-        with a chained animal. Ask before photographing people. Pay a fair price, including to the
-        fishermen.</p></div></div>
+        <p class="card__text">Do not ride elephants, do not buy coral or turtle shell, do not pose with a
+        chained animal. Ask before photographing people, and pay a fair price.</p></div></div>
     </div>
-  </div>
-</section>
-
-<section class="section">
-  <div class="wrap">
-    <div class="quote" data-reveal>Ready?<br><span class="muted" style="font-family:var(--sans);font-size:16px">
-      Pick your season, then work backwards through the twelve places.</span></div>
-    <p style="margin-top:28px" data-reveal><a class="btn" href="places.html">Browse the places</a></p>
-  </div>
+    <p style="margin:var(--space-8) 0 0" data-reveal><a class="btn btn--dark" href="places.html">Browse the places</a></p>
+</div>
 </section>
 <footer class="foot">
-  <div class="wrap">
+  <div class="container">
     <div class="foot__grid">
       <div>
         <p class="foot__line">ආයුබෝවන් — come see it yourself.</p>
-        <p class="muted" style="font-size:14.5px;max-width:34ch">An independent guide to twelve places in
-        Sri Lanka, built for people planning a first trip.</p>
+        <p style="margin:0;max-width:34ch">An independent guide to twelve places in Sri Lanka, written
+        for people planning a first trip to the island.</p>
       </div>
       <div>
         <h4>Places</h4>
@@ -217,8 +204,10 @@
     <p class="foot__credits">Photography from Wikimedia Commons (CC BY-SA / public domain): Sigiriya,
       Sri Pada, Demodara, Kandy, Galle, Udawalawe, Nuwara Eliya, Polonnaruwa, Dambulla, Mirissa,
       Koggala and Colombo. Text and selection by the site author. Static site — no trackers,
-      no cookies.</p>
+      no cookies. Visual language adapted from the open-design Apple design system
+      (github.com/nexu-io/open-design), used under its published licence.</p>
   </div>
-</footer><script src="script.js" onerror="document.documentElement.classList.remove('js')"></script>
+</footer>
+<script src="script.js" onerror="document.documentElement.classList.remove('js')"></script>
 </body>
 </html>
